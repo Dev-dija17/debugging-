@@ -1,0 +1,25 @@
+.todo-stats {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f0f4ff;
+  border-radius: 8px;
+}
+
+.stat {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.stat strong {
+  color: #667eea;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 480px) {
+  .todo-stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
